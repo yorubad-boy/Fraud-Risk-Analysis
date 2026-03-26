@@ -72,3 +72,30 @@ Across both pages, the dashboard tracks:
 
 • Fraud transaction count
 
+• Fraud rate
+
+• Total fraud amount
+
+• Year-over-year movement for key KPIs
+
+These metrics provide immediate context before drilling into patterns.
+
+## Page 1 Insights: Executive Overview
+
+### Growth vs Risk
+Transaction volume and total transaction value show strong year-over-year growth, indicating business expansion. Fraud transactions and fraud amount also increase, which is expected as volume scales.
+
+However, the fraud rate remains relatively stable, suggesting that fraud growth is largely volume-driven rather than systemic.
+
+### Fraud by Transaction Type
+ATM withdrawals and POS transactions show slightly higher fraud rates compared to card payments and transfers. This indicates that semi-physical transaction environments may carry higher operational risk.
+
+### Regional Distribution
+Fraud rates across regions remain fairly consistent, with only modest variation. This suggests fraud activity is not geographically concentrated, reducing the likelihood of location-based exploitation at scale.
+
+### Risk Band vs Fraud Outcome
+High-risk transactions account for the majority of confirmed fraud cases, validating the usefulness of the risk scoring framework.
+
+However, fraud is still present in medium- and low-risk bands, highlighting false negatives and reinforcing the need for continuous calibration.
+
+## Page 2 Insights: Fraud Monitoring
