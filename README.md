@@ -99,3 +99,49 @@ High-risk transactions account for the majority of confirmed fraud cases, valida
 However, fraud is still present in medium- and low-risk bands, highlighting false negatives and reinforcing the need for continuous calibration.
 
 ## Page 2 Insights: Fraud Monitoring
+
+### Fraud Trends Over Time
+Monthly fraud rates fluctuate throughout the year, with noticeable peaks during certain periods. These variations may align with seasonal spending behavior or opportunistic fraud activity.
+
+### Risk Band vs Fraud Rate
+Fraud rate increases significantly as risk level increases:
+
+• **Low Risk**: lowest fraud rate
+
+• **Medium Risk**: moderate fraud concentration
+
+• **High Risk**: highest fraud rate
+
+This confirms that risk segmentation is directionally correct, even if not exhaustive.
+
+### Channel-Level Risk
+POS terminals and ATM channels show higher fraud rates compared to mobile and web channels. This suggests the need for tighter controls or additional verification layers in these channels.
+
+### Device-Level Insights
+Fraud rates are relatively balanced across Android, iOS, and web devices. This indicates fraudsters operate across platforms rather than exploiting a single device ecosystem.
+
+### International Transactions
+International transactions show a significantly higher fraud rate despite lower overall volume. This makes international activity one of the clearest high-risk segments in the dataset.
+
+### Time-Based Patterns
+Fraud rates increase during late-night and early-morning hours, aligning with known fraud behavior when oversight and customer awareness may be lower.
+
+## Business Implications
+For a digital payments company like Monetrust, these insights support several actions:
+
+• Apply stricter controls to high-risk and international transactions
+
+• Increase monitoring during high-risk time windows
+
+• Strengthen controls on POS and ATM channels
+
+• Continuously refine risk scoring to reduce false negatives
+
+• Move from broad rules to targeted, segment-specific interventions
+
+## Conclusion
+This project demonstrates how transaction-level data can be transformed into actionable fraud intelligence through thoughtful dashboard design.
+
+Rather than focusing solely on prediction, the dashboard emphasizes visibility, segmentation, and decision support — critical components of real-world fraud management.
+
+Effective fraud prevention is not about eliminating risk entirely, but about understanding where risk lives and acting decisively.
